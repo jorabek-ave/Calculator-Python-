@@ -1,0 +1,5 @@
+a = int(input("Son 1: "))
+b = int(input("Son 2: "))
+print("Yig'indi:", a+b)
+print("Ayirma:", a-b)
+print("Ko'paytma:", a*b)
